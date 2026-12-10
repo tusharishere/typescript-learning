@@ -1,0 +1,11 @@
+"use strict";
+let fruits;
+fruits = ['mango', 'apple', 'banana'];
+console.log(fruits);
+let animals;
+animals = ['Tiger', 'Lion'];
+console.log(animals);
+let genricArray;
+genricArray = ['IBM', 10, true, 102, 'TCS'];
+console.log(genricArray);
+console.log(genricArray[0]);
